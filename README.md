@@ -1,4 +1,5 @@
 # Mini-SPICE
+[![tests](https://github.com/justso2006/mini-spice/actions/workflows/tests.yml/badge.svg)](https://github.com/justso2006/mini-spice/actions/workflows/tests.yml)
 
 從零寫起的電路模擬器：讀入 netlist，解出電壓與電流，再用蒙地卡羅法估計元件有誤差時的量產良率。
 
