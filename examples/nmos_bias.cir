@@ -1,0 +1,13 @@
+* NMOS common-source bias point
+VDD vdd 0 5
+RG1 vdd g 300k
+RG2 g 0 200k
+RD vdd d 2k
+M1 d g 0 0 NMOD W=10u L=1u
+.model NMOD NMOS(VTO=1 KP=100u LAMBDA=0.02)
+.tol RG1 RG2 RD 5% uniform
+.tol M1.k 10% normal
+.tol M1.vt 5% normal
+.spec i(M1) 0.42m 0.62m
+.mc 10000 seed=2026
+.end

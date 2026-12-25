@@ -1,0 +1,10 @@
+* RC charging, checked at t = 1 ms
+V1 in 0 PULSE(0 5 0 0 0 1 2)
+R1 in out 1k
+C1 out 0 1u
+.tran 50u 5m
+.tol R1 5% uniform
+.tol C1 10% uniform
+.spec v(out) 3.0 3.3 at=1m
+.mc 1000 seed=2026
+.end

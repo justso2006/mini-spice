@@ -1,0 +1,10 @@
+* CMOS inverter driving a 100 fF load
+VDD vdd 0 3.3
+VIN in 0 PULSE(0 3.3 1n 0.1n 0.1n 4n 10n)
+MN out in 0 0 NMOD W=2u L=0.5u
+MP out in vdd vdd PMOD W=5u L=0.5u
+CL out 0 100f
+.model NMOD NMOS(VTO=0.7 KP=100u LAMBDA=0.05)
+.model PMOD PMOS(VTO=-0.7 KP=40u LAMBDA=0.05)
+.tran 0.02n 20n
+.end

@@ -1,0 +1,8 @@
+* 5V to 3.3V divider with 10% resistors
+V1 in 0 5
+R1 in out 5.1k
+R2 out 0 10k
+.tol R1 R2 10% uniform
+.spec v(out) 3.201 3.399
+.mc 10000 seed=2026
+.end
